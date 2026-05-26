@@ -1,0 +1,15 @@
+{
+    "name": "noteflow.pranay",
+    "description": "Offline Markdown Notes App for Ubuntu Touch",
+    "architecture": "$ENV{ARCH}",
+    "title": "noteflow",
+    "hooks": {
+        "noteflow": {
+            "apparmor": "noteflow.apparmor",
+            "desktop":  "noteflow.desktop"
+        }
+    },
+    "version": "1.0.0",
+    "maintainer": "pranay patel <pranaypatel176@gmail.com>",
+    "framework" : "$ENV{CLICK_FRAMEWORK}"
+}
